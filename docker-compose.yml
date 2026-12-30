@@ -1,0 +1,17 @@
+services:
+  mock-ispu:
+    build: .
+    container_name: mock-ispu-server
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8081}:8081"
+    environment:
+      - PORT=8081
+      - TZ=Asia/Jakarta
+      - DATA_FILE=/app/data/mock_klhk.json
+      - ADMIN_USERNAME=${ADMIN_USERNAME:-admin}
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD:-}
+      - CORS_ORIGINS=${CORS_ORIGINS:-*}
+      - RATE_LIMIT_RPS=${RATE_LIMIT_RPS:-30}
+    volumes:
+      - ./data:/app/data

@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/helppage.tsx","./src/components/historypage.tsx","./src/components/loginpage.tsx","./src/components/logspage.tsx","./src/components/overviewpage.tsx","./src/components/settingspage.tsx","./src/components/stationspage.tsx","./src/components/tokenspage.tsx"],"version":"5.9.3"}
